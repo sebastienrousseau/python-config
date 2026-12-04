@@ -17,6 +17,6 @@ permissions:
 jobs:
   native:
     name: Toolchain accepts the presets
-    uses: sebastienrousseau/config/.github/workflows/reusable-native-validate.yml@f62f4df4bdc67b10d86c7c0e00c8515d40345d46 # main
+    uses: sebastienrousseau/config/.github/workflows/reusable-native-validate.yml@5781e7c24e8e0f90bf0411f05862341a22e9af45 # main
     with:
       language: python
