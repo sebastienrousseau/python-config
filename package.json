@@ -1,6 +1,6 @@
 {
   "name": "@sebastienrousseau/python-config",
-  "version": "0.0.9",
+  "version": "0.0.10",
   "description": "Shareable Python configuration providing standardized Ruff, Black, Flake8, and MyPy rules adhering to modern 2026 standards.",
   "author": "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>",
   "license": "Apache-2.0 OR MIT",
@@ -61,7 +61,7 @@
   },
   "sideEffects": false,
   "devDependencies": {
-    "@sebastienrousseau/config-kit": "^0.0.8"
+    "@sebastienrousseau/config-kit": "^0.0.10"
   },
   "configKit": {
     "shape": "object",
